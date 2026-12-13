@@ -2,7 +2,7 @@
 
 Web estática (HTML + CSS + JS), sin dependencias ni compilación. Se adapta a escritorio y móvil.
 
-**Todos los datos son ficticios**: teléfono, correo, dirección, datos legales, nombres y números de colegiada del equipo, cifras, opiniones y fechas de talleres. Los retratos del equipo están generados por IA (no son personas reales). Antes de usar la web para un centro real hay que sustituirlos y revisar los textos legales con una asesoría.
+**Todos los datos son ficticios**: teléfono, correo, dirección, datos legales, números de colegiada, formación y presentaciones del equipo, cifras, opiniones y fechas de talleres. Los nombres del equipo son reales, pero sus retratos están generados por IA (no son sus fotos). Antes de usar la web para un centro real hay que sustituirlos y revisar los textos legales con una asesoría.
 
 ## Páginas
 - `index.html`: portada
